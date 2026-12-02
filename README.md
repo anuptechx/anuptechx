@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**anuptechx/anuptechx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Anup Kumar
 
-Here are some ideas to get you started:
+### 💻 CSE Student | Aspiring Developer 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about Coding, Web Development & Software Development.
+
+### ⚡ Tech Stack
+- C
+- C++
+- Python
+- HTML
+- CSS
+- JavaScript
+
+### 🎯 Interests
+- Programming & DSA
+- Web Development
+- Software Development
+
+### 🌱 Always Learning, Always Growing!
+
+### 📫 Connect With Me
+- GitHub: [@anuptechx](https://github.com/anuptechx)
+
+---
+⭐ Thanks for visiting my profile!
